@@ -226,6 +226,11 @@ header #header-container #header-right {
     gap: 1.5rem;
 }
 
+header #header-container #header-right .lets-talk {
+   display: flex;
+   flex-direction: row;
+}
+
 header #header-container #header-right a {
    text-decoration: none;
    color: inherit;
