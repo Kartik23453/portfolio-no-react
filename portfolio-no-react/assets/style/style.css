@@ -218,7 +218,9 @@ header #header-container {
 header #header-container #header-left {
     display: flex;
     gap: 0.5rem;
+    align-items: center;
 }
+ 
 
 header #header-container #header-right {
     display: flex;
