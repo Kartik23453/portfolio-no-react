@@ -183,9 +183,9 @@
 }
 
 .box {
-    margin-right: 104px;
-    margin-left: 104px;
     background-color: var(--color-background);
+    padding-right: 3vw;
+    padding-left: 3vw;
 }
 
 /* Text Classes */
@@ -202,10 +202,6 @@
     font-weight: var(--fw-medium);
     font-size: var(--fs-label-code);
 }
-
-.text-
-
-
 
 header {
     height: 4rem;
@@ -228,4 +224,9 @@ header #header-container #header-right {
     display: flex;
     justify-content: space-between;
     gap: 1.5rem;
+}
+
+header #header-container #header-right a {
+   text-decoration: none;
+   color: inherit;
 }
