@@ -228,7 +228,6 @@ header #header-container #header-right {
 
 header #header-container #header-right .lets-talk {
    display: flex;
-   flex-direction: row;
 }
 
 header #header-container #header-right a {
