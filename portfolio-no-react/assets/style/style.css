@@ -280,9 +280,17 @@ header #header-container #header-right a:hover {
    color: var(--color-primary-fixed-dim)
 }
 
+header #header-container #header-right .display-none-at-condition {
+   @media (max-width: 900px) {
+      display: none;
+   }
+}
+
 #about {
    background-color: var(--color-background);
-   padding-top: var(--space-md);
+   padding-top: calc(var(--space-md) + 4rem);
+   display: flex;
+   justify-content: center;
 }
 
 #about h1 {
@@ -295,6 +303,7 @@ header #header-container #header-right a:hover {
 
 #about #about-container {
    max-width: 500px;
+   
 }
 
 #about #description-box {
