@@ -218,9 +218,6 @@ a {
 .content-container {
    border: 1px solid var(--color-outline);
    border-radius: var(--radius-full);
-   /* margin-top: var(--space-md);
-   margin-right: var(--space-xl);
-   margin-left: var(--space-xl); */
    background-color: var(--color-on-primary-fixed);
 }
 
@@ -260,6 +257,7 @@ header #header-container #header-left #builder {
  
 
 header #header-container #header-right {
+   flex-wrap: wrap;
     display: flex;
     justify-content: space-between;
     gap: 1.5rem;
@@ -331,8 +329,9 @@ header #header-container #header-right a:hover {
 }
 
 #certifications #certifications-frame {
+   flex-wrap: wrap;
    display: flex;
-   gap: var(--space-xs);
+   justify-content: space-between;
 }
 
 #skills {
